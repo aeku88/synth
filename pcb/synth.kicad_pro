@@ -662,13 +662,21 @@
         "uuid": "91045efa-d16b-488f-952a-ff005ff7e6fa"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U1-3,J1,C_Polarized1,#PWR2-6,C1-3",
     "variants": []
   },
   "sheets": [
     [
       "91045efa-d16b-488f-952a-ff005ff7e6fa",
       "synth"
+    ],
+    [
+      "e6839c06-76f2-420e-9fd4-11060db67f3e",
+      "mcu"
+    ],
+    [
+      "7e51c9eb-bb55-4f39-933c-1e54114d8250",
+      "audio"
     ]
   ],
   "text_variables": {},
