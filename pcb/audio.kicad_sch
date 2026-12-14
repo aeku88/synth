@@ -1004,6 +1004,249 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Transistor_BJT:MMBT2222A"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "MMBT2222A"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/MMBT2222A.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "600mA Ic, 40V Vce, NPN Transistor, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "NPN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=B 2=E 3=C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "NPN Transistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MMBT2222A_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MMBT2222A_1_1"
+				(polyline
+					(pts
+						(xy 0.635 0.635) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -0.635) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3.3VA"
 			(power global)
 			(pin_numbers
@@ -1665,6 +1908,247 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "symbols:AudioJack3_SwitchR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "AudioJack3_SwitchR"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Audio Jack, 3 Poles (Stereo / TRS), Switched TR Poles (Normalling)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "audio jack receptacle stereo headphones phones TRS connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Jack*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AudioJack3_SwitchR_0_1"
+				(rectangle
+					(start -5.08 -5.08)
+					(end -6.35 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -5.08) (xy -1.27 -5.715) (xy -0.635 -5.08) (xy -0.635 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.08) (xy 0.635 -5.715) (xy 1.27 -5.08) (xy 2.54 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 -0.254) (xy 0.762 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.54 3.81)
+					(end -5.08 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy -2.54 2.54) (xy -2.54 -5.08) (xy -3.175 -5.715) (xy -3.81 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 0.508 -2.54) (xy 0.508 -0.254) (xy 0.254 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AudioJack3_SwitchR_1_1"
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "R"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "RN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "T"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3231,6 +3715,26 @@
 		)
 		(uuid "0030d91c-d5f9-4294-975f-2a887adab0bf")
 	)
+	(text_box "Headphone Jack"
+		(exclude_from_sim no)
+		(at 356.87 215.9 0)
+		(size 21.59 10.4304)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left top)
+		)
+		(uuid "01dbe280-d708-4596-b77e-5937a031cd1f")
+	)
 	(text_box "Bulk and bypass capacitors for power pins."
 		(exclude_from_sim no)
 		(at 269.24 56.4688 0)
@@ -3290,6 +3794,26 @@
 			(justify left top)
 		)
 		(uuid "263c1a65-d90b-45dc-ae20-0bc5c1c425b9")
+	)
+	(text_box "Switched stereo headphone jack allows for hardware level auto-muting of the onboard speakers when headphones are plugged in."
+		(exclude_from_sim no)
+		(at 335.28 227.33 0)
+		(size 67.31 42.4388)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "272b6a53-fa95-4890-bfb9-1d77e2ea5d78")
 	)
 	(text_box "Headphone Amplifier\n"
 		(exclude_from_sim no)
@@ -3351,6 +3875,46 @@
 		)
 		(uuid "88b82052-fd20-4fc9-8bac-c40c7e1e005b")
 	)
+	(text_box "The DAC output is then passed into a dual-gang audio potentiometer for master volume control. This component was chosen because it supports two electrically isolated potentiometer tracks (6 pins total) that adjust two separate circuits simultaneously, which is necessary for the stereo input signal. The resistance also varies logarithmically since humans perceive loudness logarithmically."
+		(exclude_from_sim no)
+		(at 149.86 140.97 0)
+		(size 67.31 42.4388)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "8f9f898a-d60c-465f-a3c9-0dee51aa6b2c")
+	)
+	(text_box "The speaker amplifier amplifies the output from the potentiometer in order to drive the 3W, 3 ohm onboard speakers. The PAM8406 was chosen to satisfy this role because of its ability to be powered from a 5V source (in this case USB) and its minimal supporting circuitry. "
+		(exclude_from_sim no)
+		(at 252.73 142.24 0)
+		(size 67.31 42.4388)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "943bd55a-746f-4c26-96ec-3d4933a10aa2")
+	)
 	(text_box "In order to prevent potential pops during STM32 startup, pin will be pulled to GND and then set to high after bootup."
 		(exclude_from_sim no)
 		(at 232.41 104.7168 0)
@@ -3371,10 +3935,30 @@
 		)
 		(uuid "c4723cf7-3a48-4dda-a414-ab0a1aca42e5")
 	)
+	(text_box "Onboard speaker mute circuit (low-side switching) when headphone jack is plugged in."
+		(exclude_from_sim no)
+		(at 356.87 194.31 0)
+		(size 20.32 25.37)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ca6a1852-0e6d-41ea-92ca-bee8142b158f")
+	)
 	(text_box "Volume Control"
 		(exclude_from_sim no)
-		(at 175.26 133.35 0)
-		(size 17.78 10.4304)
+		(at 167.64 135.6196 0)
+		(size 36.83 10.4304)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width -0.0001)
@@ -3430,6 +4014,46 @@
 			(justify left top)
 		)
 		(uuid "da21ed21-5c66-4f96-bbd3-f305c1ab6982")
+	)
+	(text_box "The start of the audio output pipeline starts with the DAC to convert the digital audio waveforms from the STM32 to an actual analog audio signal. The PCM5102A was chosen because of its popularity and high-resolution supporting 24-bit, and 32 bit inputs. It interfaces with the STM32 via 3-wire PLL I2S and outputs stereo ground-centered single-ended 2.1 Vrms lines."
+		(exclude_from_sim no)
+		(at 48.26 140.97 0)
+		(size 67.31 42.4388)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ed55ffb1-b762-4fc3-8e94-277318faedb5")
+	)
+	(text_box "The headphone amplifier amplifies the output from the potentiometer for the 3.5 mm headphone jack. The TPA6132A2RTE was chosen to satisfy this role because of its popularity and ismple hardware gain control. Since the 2.1 Vrms easily clips the 5V supply, the gain is set to min (-6 dB) and voltage dividers are used at the input pin."
+		(exclude_from_sim no)
+		(at 248.92 227.33 0)
+		(size 67.31 42.4388)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width -0.0001)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ee32d9d8-62f8-4c70-a10c-03490c3ebe72")
 	)
 	(junction
 		(at 279.4 48.26)
@@ -3943,6 +4567,16 @@
 	)
 	(wire
 		(pts
+			(xy 359.41 182.88) (xy 387.35 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63f9c033-b04a-4b47-a28e-b0e4e72f0b6d")
+	)
+	(wire
+		(pts
 			(xy 43.18 43.18) (xy 43.18 45.72)
 		)
 		(stroke
@@ -3950,6 +4584,16 @@
 			(type default)
 		)
 		(uuid "659f5b8d-e122-47b5-ad30-d1183da75321")
+	)
+	(wire
+		(pts
+			(xy 377.19 200.66) (xy 377.19 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a9f65e1-7a37-4dd4-b7b5-ad4128144aef")
 	)
 	(wire
 		(pts
@@ -4003,6 +4647,16 @@
 	)
 	(wire
 		(pts
+			(xy 359.41 182.88) (xy 359.41 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "741a797d-80cb-4f29-8bb0-49e5f5864955")
+	)
+	(wire
+		(pts
 			(xy 280.67 81.28) (xy 280.67 83.82)
 		)
 		(stroke
@@ -4030,6 +4684,16 @@
 			(type default)
 		)
 		(uuid "77fb7b2e-7162-4ed7-8b01-ac0fb35167cf")
+	)
+	(wire
+		(pts
+			(xy 387.35 182.88) (xy 387.35 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7814e3fe-279a-4b15-95b7-3224318c9416")
 	)
 	(wire
 		(pts
@@ -4230,6 +4894,16 @@
 			(type default)
 		)
 		(uuid "c52dc043-809e-402b-9333-1b847ddee145")
+	)
+	(wire
+		(pts
+			(xy 369.57 190.5) (xy 359.41 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c81260f0-9970-4245-8492-9ef5cfbc14db")
 	)
 	(wire
 		(pts
@@ -4611,6 +5285,16 @@
 		)
 		(uuid "2747a9c9-646a-4976-b77a-9c3f484364be")
 	)
+	(label "HP_OUT_R"
+		(at 359.41 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c26f7cc-c878-4dce-bd61-4d0be60c8674")
+	)
 	(label "VOL_OUT_L"
 		(at 270.51 88.9 180)
 		(effects
@@ -4651,6 +5335,16 @@
 		)
 		(uuid "73697f22-b8be-4c96-bdbd-32cace670a95")
 	)
+	(label "HP_OUT_L"
+		(at 359.41 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "774aa348-8bdb-4446-bf4c-d2215b661da6")
+	)
 	(label "VOL_OUT_R"
 		(at 270.51 93.98 180)
 		(effects
@@ -4671,6 +5365,16 @@
 		)
 		(uuid "a1674875-6e49-4342-ba21-9405c7710d0d")
 	)
+	(label "HP_OUT_R"
+		(at 298.45 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a960a85a-1122-455e-abbb-9fe25a6521c3")
+	)
 	(label "STEREO_R"
 		(at 257.81 180.34 180)
 		(effects
@@ -4680,6 +5384,16 @@
 			(justify right bottom)
 		)
 		(uuid "abf6b5a0-b196-48c3-9935-82e550ac8106")
+	)
+	(label "HP_OUT_L"
+		(at 298.45 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae3db35f-bc20-4b79-ad4f-cff2a0994dc8")
 	)
 	(label "I2S_LRCK"
 		(at 69.85 92.71 180)
@@ -4710,6 +5424,16 @@
 			(justify right bottom)
 		)
 		(uuid "b3af56ba-a8bf-45f2-9b74-b6de8724e436")
+	)
+	(label "AMP_MUTE"
+		(at 377.19 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df5ea3db-a69d-46a1-8ff1-de4c82c03080")
 	)
 	(label "I2S_BCK"
 		(at 69.85 97.79 180)
@@ -4838,6 +5562,92 @@
 			(project "synth"
 				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa/7e51c9eb-bb55-4f39-933c-1e54114d8250"
 					(reference "C309")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "symbols:AudioJack3_SwitchR")
+		(at 354.33 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a5abaaf-8c0e-4df3-b9f8-cb539f0583c4")
+		(property "Reference" "J301"
+			(at 352.425 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AudioJack3_SwitchR"
+			(at 352.425 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 354.33 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 354.33 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Audio Jack, 3 Poles (Stereo / TRS), Switched TR Poles (Normalling)"
+			(at 354.33 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "RN"
+			(uuid "b675b0c4-d55f-46d9-9189-2d194d4e50f6")
+		)
+		(pin "S"
+			(uuid "5b54dab7-fa0c-4ca9-8ed3-188b0a2081ff")
+		)
+		(pin "R"
+			(uuid "aa5e6185-c51f-45d4-9554-f43b04d2fd6b")
+		)
+		(pin "T"
+			(uuid "b913c272-9ac2-4988-b0f5-3263b88390dd")
+		)
+		(instances
+			(project "synth"
+				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa/7e51c9eb-bb55-4f39-933c-1e54114d8250"
+					(reference "J301")
 					(unit 1)
 				)
 			)
@@ -5281,6 +6091,85 @@
 			(project "synth"
 				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa/7e51c9eb-bb55-4f39-933c-1e54114d8250"
 					(reference "C304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 387.35 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2358d38c-2450-4a03-ae39-d2aaeb663264")
+		(property "Reference" "#PWR026"
+			(at 387.35 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 387.35 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 387.35 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 387.35 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 387.35 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cfe6c908-dbed-4bab-976a-faf93ee9e8c7")
+		)
+		(instances
+			(project "synth"
+				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa/7e51c9eb-bb55-4f39-933c-1e54114d8250"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -7020,6 +7909,115 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_BJT:MMBT2222A")
+		(at 374.65 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8aae741b-b367-44bb-a8f0-00ff38c2c746")
+		(property "Reference" "Q1"
+			(at 378.968 196.342 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MMBT2222A"
+			(at 381.508 196.342 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 379.73 192.405 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/MMBT2222A.pdf"
+			(at 374.65 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "600mA Ic, 40V Vce, NPN Transistor, SOT-23"
+			(at 374.65 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 374.65 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
+			(at 374.65 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "89f21da9-763b-4d03-a7ce-bbcc902ec209")
+		)
+		(pin "3"
+			(uuid "ff7ac051-1b2c-485b-b7bb-ca7c3d35d6eb")
+		)
+		(pin "1"
+			(uuid "48bea413-d38c-4335-b269-b7d319538b9b")
+		)
+		(instances
+			(project "synth"
+				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa/7e51c9eb-bb55-4f39-933c-1e54114d8250"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "symbols:C")
 		(at 121.92 49.53 0)
 		(unit 1)
@@ -8237,6 +9235,85 @@
 			(project "synth"
 				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa/7e51c9eb-bb55-4f39-933c-1e54114d8250"
 					(reference "R302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 377.19 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c8740d93-263b-4826-994c-310aeac49a0b")
+		(property "Reference" "#PWR027"
+			(at 377.19 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 377.19 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 377.19 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 377.19 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 377.19 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d074491a-de56-4e88-b499-0f87cda11828")
+		)
+		(instances
+			(project "synth"
+				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa/7e51c9eb-bb55-4f39-933c-1e54114d8250"
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
