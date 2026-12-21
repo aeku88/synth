@@ -21,7 +21,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "2cf8aca7-14be-474a-9ac3-7622b0be881c")
-		(property "Sheetname" "io"
+		(property "Sheetname" "controls"
 			(at 55.88 76.7584 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32,7 +32,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "io.kicad_sch"
+		(property "Sheetfile" "controls.kicad_sch"
 			(at 55.88 116.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
