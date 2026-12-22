@@ -562,7 +562,7 @@
 	)
 	(text "Keyboard"
 		(exclude_from_sim no)
-		(at 153.67 111.76 0)
+		(at 162.56 110.49 0)
 		(effects
 			(font
 				(size 3.175 3.175)
@@ -572,7 +572,7 @@
 	)
 	(text_box "Linear hall effect switches were chosen for the onboard keyboard in order to allow for dynamics while playing via keystroke speed detection which is not supported by digital switches. The MLX90296RLD was chosen in particular because of its ability to be put into an extremely low power mode, which will help extend battery life. "
 		(exclude_from_sim no)
-		(at 110.998 116.332 0)
+		(at 119.888 115.062 0)
 		(size 85.09 44.45)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -590,245 +590,269 @@
 		)
 		(uuid "35378b5f-ba7f-4083-9b12-75d9a6e1ec10")
 	)
-	(label "KEY_OUT"
-		(at 285.75 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0553ac2e-b671-4f90-ae01-73cbc17c31fe")
-	)
-	(label "KEY_OUT"
-		(at 267.97 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0b607cb1-534b-4f7d-843e-8ae979833761")
-	)
-	(label "KEY_OUT"
-		(at 95.25 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "120a559b-6db3-4dc1-9b08-d88afdd1829c")
-	)
-	(label "KEY_OUT"
-		(at 191.77 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "24c20a8f-757c-46d5-8b17-70dbbce000b2")
-	)
-	(label "KEY_OUT"
-		(at 248.92 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "258e6e69-7f94-440a-a439-055f774ca3fc")
-	)
-	(label "KEY8_EN"
+	(hierarchical_label "KEYS_EN"
+		(shape input)
 		(at 210.82 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "2d821520-759b-454d-9772-5b146baf5c79")
+		(uuid "07f961ee-182a-437a-b7d6-2158a461edea")
 	)
-	(label "KEY10_EN"
-		(at 248.92 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2fcfdf9e-4c14-43a3-a6cf-c94f3baa5d17")
-	)
-	(label "KEY7_EN"
-		(at 191.77 64.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3b7a85ad-ed94-46c6-8ede-5a19c0cb226d")
-	)
-	(label "KEY4_EN"
-		(at 114.3 64.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4711d3f5-8352-4b65-8b53-e1a8dd1915bf")
-	)
-	(label "KEY_OUT"
-		(at 76.2 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "512b658c-b381-48e4-b13a-84ff0c9dfa56")
-	)
-	(label "KEY_OUT"
-		(at 210.82 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5af2d11a-e977-4892-bd1b-96fbf35c253f")
-	)
-	(label "KEY12_EN"
-		(at 285.75 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "70d11054-652e-40eb-817f-c9a1d1ddf588")
-	)
-	(label "KEY6_EN"
-		(at 172.72 87.63 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "719b425b-8dac-4113-a868-397ec5f2db16")
-	)
-	(label "KEY_OUT"
-		(at 133.35 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7ab7dfaf-18b2-4da1-aa81-87325af28c46")
-	)
-	(label "KEY_OUT"
-		(at 114.3 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "99791716-706e-4722-934f-bd5b78d64331")
-	)
-	(label "KEY1_EN"
-		(at 57.15 87.63 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9aaa323c-5d98-471a-98ee-8ffa354b89bc")
-	)
-	(label "KEY5_EN"
+	(hierarchical_label "KEYS_EN"
+		(shape input)
 		(at 133.35 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "9b06983c-e737-4150-adda-6a56d43a9fe7")
+		(uuid "0af388df-19bc-4bb1-b922-2ccdfb379ea0")
 	)
-	(label "KEY_OUT"
-		(at 172.72 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a335c30f-a1b3-4662-b550-7d7debff76c9")
-	)
-	(label "KEY_OUT"
-		(at 57.15 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d3069101-2412-4c35-8280-62bb39d5678a")
-	)
-	(label "KEY9_EN"
-		(at 229.87 64.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e68dd8a5-7892-4ee8-8e22-d30c147bb8a0")
-	)
-	(label "KEY3_EN"
-		(at 95.25 87.63 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e8c7cc47-fafb-4f0a-bca9-942dd92a4887")
-	)
-	(label "KEY2_EN"
+	(hierarchical_label "KEYS_EN"
+		(shape input)
 		(at 76.2 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "ec6a1a79-107f-47f6-abea-c5d56800a76c")
+		(uuid "17a2d3a4-9747-41f5-b6f0-dcc60aab4f94")
 	)
-	(label "KEY_OUT"
-		(at 229.87 57.15 0)
+	(hierarchical_label "KEY12_OUT"
+		(shape output)
+		(at 285.75 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "ed2958f7-520c-4518-b7cb-eec3b43a35b4")
+		(uuid "32bbb5d9-2be5-4d95-b08e-e8eca153b8c6")
 	)
-	(label "KEY11_EN"
+	(hierarchical_label "KEYS_EN"
+		(shape input)
 		(at 267.97 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "f706b05d-42dc-4c10-a35e-689cd1d39d5d")
+		(uuid "51cb2460-5b5b-492f-b5a2-64d2164e69e9")
+	)
+	(hierarchical_label "KEYS_EN"
+		(shape input)
+		(at 191.77 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "572129f2-0ee2-405d-b403-d88e11060143")
+	)
+	(hierarchical_label "KEY6_OUT"
+		(shape output)
+		(at 172.72 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "620af02b-e0bf-452c-8271-4dcfcd399fa2")
+	)
+	(hierarchical_label "KEY10_OUT"
+		(shape output)
+		(at 248.92 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "62257271-0677-4a86-b282-8f077aeccdf8")
+	)
+	(hierarchical_label "KEY1_OUT"
+		(shape output)
+		(at 57.15 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "683c74f6-f3fa-48fe-950a-76146daa7894")
+	)
+	(hierarchical_label "KEYS_EN"
+		(shape input)
+		(at 57.15 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6c5777c6-c899-4e97-91e2-17d06c9a52f2")
+	)
+	(hierarchical_label "KEYS_EN"
+		(shape input)
+		(at 172.72 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7c7eeb4b-0313-46b7-ad94-7ab085b7c889")
+	)
+	(hierarchical_label "KEY9_OUT"
+		(shape output)
+		(at 229.87 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8009a701-6f63-416b-914d-50dbc90f4dee")
+	)
+	(hierarchical_label "KEY11_OUT"
+		(shape output)
+		(at 267.97 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "846a5209-8cbc-42f1-a078-44ea3b0e420b")
+	)
+	(hierarchical_label "KEYS_EN"
+		(shape input)
+		(at 248.92 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "923200b4-8f19-470e-91a9-e29926c2cd64")
+	)
+	(hierarchical_label "KEYS_EN"
+		(shape input)
+		(at 229.87 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a78eb9d1-0373-4959-b645-97f7894da082")
+	)
+	(hierarchical_label "KEY8_OUT"
+		(shape output)
+		(at 210.82 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b4a5747f-767a-4de4-bbb5-1122516b89d5")
+	)
+	(hierarchical_label "KEY4_OUT"
+		(shape output)
+		(at 114.3 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b4cd0add-a474-4412-99e3-fcd178e2b876")
+	)
+	(hierarchical_label "KEYS_EN"
+		(shape input)
+		(at 95.25 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c909a99e-9cdb-4c7c-ba97-6996c836dcfe")
+	)
+	(hierarchical_label "KEY3_OUT"
+		(shape output)
+		(at 95.25 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cdb0e4bd-8c41-4f34-9b14-e98535f77b71")
+	)
+	(hierarchical_label "KEYS_EN"
+		(shape input)
+		(at 114.3 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dfbe6066-26d8-4111-8789-a845a6fc4a0d")
+	)
+	(hierarchical_label "KEY2_OUT"
+		(shape output)
+		(at 76.2 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ee3bd920-1ce5-4929-8e1a-ca7177050770")
+	)
+	(hierarchical_label "KEY5_OUT"
+		(shape output)
+		(at 133.35 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f40e066a-7c60-4678-988b-81c3dc6bdfb4")
+	)
+	(hierarchical_label "KEY7_OUT"
+		(shape output)
+		(at 191.77 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f8674729-d6b2-4ee7-8cef-15685c53a6e6")
+	)
+	(hierarchical_label "KEYS_EN"
+		(shape input)
+		(at 285.75 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fa957540-e027-40f0-8ffe-a31882c94e97")
 	)
 	(symbol
 		(lib_id "symbols:MLX90296RLD")

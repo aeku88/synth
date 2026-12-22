@@ -6,8 +6,8 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
-		(at 55.88 77.47)
-		(size 40.64 38.1)
+		(at 63.5 64.77)
+		(size 22.86 58.42)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -18,11 +18,11 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 77 79 104 1)
 		)
 		(uuid "2cf8aca7-14be-474a-9ac3-7622b0be881c")
-		(property "Sheetname" "controls"
-			(at 55.88 76.7584 0)
+		(property "Sheetname" "keyboard"
+			(at 63.5 64.0584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32,8 +32,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "controls.kicad_sch"
-			(at 55.88 116.1546 0)
+		(property "Sheetfile" "keyboard.kicad_sch"
+			(at 63.5 123.7746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41,6 +41,136 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "KEY3_OUT" output
+			(at 86.36 85.09 0)
+			(uuid "cff29343-40cc-480d-8129-c919c47508f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "KEYS_EN" input
+			(at 86.36 68.58 0)
+			(uuid "f990f7a5-be5d-4447-aabc-929c5a0e87ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "KEY10_OUT" output
+			(at 86.36 111.76 0)
+			(uuid "ede47287-63db-4d58-b79a-cd23f9a2744b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "KEY11_OUT" output
+			(at 86.36 115.57 0)
+			(uuid "b9dfef02-6dbe-440d-8865-2cbc5f600339")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "KEY12_OUT" output
+			(at 86.36 119.38 0)
+			(uuid "9d9aa95c-1fd2-4a45-a4cb-3950d97e7ae7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "KEY1_OUT" output
+			(at 86.36 77.47 0)
+			(uuid "da9ff278-d0f3-425d-9b06-315a9b763133")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "KEY2_OUT" output
+			(at 86.36 81.28 0)
+			(uuid "b935bcbb-af11-4a7a-842b-f0c47fc65086")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "KEY4_OUT" output
+			(at 86.36 88.9 0)
+			(uuid "0861e1e0-b1f8-4529-a52c-e4adbd10dd2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "KEY5_OUT" output
+			(at 86.36 92.71 0)
+			(uuid "09842838-2bd6-40c7-b35a-99208375b96b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "KEY6_OUT" output
+			(at 86.36 96.52 0)
+			(uuid "0cda8e2c-5998-4fc0-9402-26b34fca77b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "KEY7_OUT" output
+			(at 86.36 100.33 0)
+			(uuid "fdc5b6fe-3f84-4355-b9de-2ae79ab706ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "KEY8_OUT" output
+			(at 86.36 104.14 0)
+			(uuid "fcb2980a-8d53-4c8d-bb41-b37512abccf5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "KEY9_OUT" output
+			(at 86.36 107.95 0)
+			(uuid "181c3839-d1f4-45b6-aa06-9283544ae605")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
