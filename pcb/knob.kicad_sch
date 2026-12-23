@@ -1173,7 +1173,7 @@
 					(unit 1)
 				)
 				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa/dbe04ac5-4f98-45bb-a998-cb865534aab7"
-					(reference "R1")
+					(reference "R601")
 					(unit 1)
 				)
 			)
@@ -1505,7 +1505,7 @@
 					(unit 1)
 				)
 				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa/dbe04ac5-4f98-45bb-a998-cb865534aab7"
-					(reference "C1")
+					(reference "C601")
 					(unit 1)
 				)
 			)
@@ -1680,7 +1680,7 @@
 					(unit 1)
 				)
 				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa/dbe04ac5-4f98-45bb-a998-cb865534aab7"
-					(reference "SW1")
+					(reference "SW601")
 					(unit 1)
 				)
 			)
@@ -1763,7 +1763,7 @@
 					(unit 1)
 				)
 				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa/dbe04ac5-4f98-45bb-a998-cb865534aab7"
-					(reference "R2")
+					(reference "R602")
 					(unit 1)
 				)
 			)
