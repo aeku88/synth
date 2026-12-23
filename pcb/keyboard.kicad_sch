@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "1f102119-9612-4753-98ee-ebcf46f4f152")
-	(paper "A2")
+	(paper "A4")
 	(lib_symbols
 		(symbol "power:+3.3VA"
 			(power global)
@@ -540,19 +540,9 @@
 		)
 		(uuid "b74cd909-cdab-4b84-8f12-946fbcfbdab8")
 	)
-	(text "Knobs"
-		(exclude_from_sim no)
-		(at 114.3 254.254 0)
-		(effects
-			(font
-				(size 3.175 3.175)
-			)
-		)
-		(uuid "17912741-ca9d-4321-b0c7-6916ab06c8b9")
-	)
 	(text "IMPORTANT: Ensure that the correct polarity version is ordered. "
 		(exclude_from_sim no)
-		(at 78.232 36.576 0)
+		(at 62.484 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -562,7 +552,7 @@
 	)
 	(text "Keyboard"
 		(exclude_from_sim no)
-		(at 162.56 110.49 0)
+		(at 147.32 137.16 0)
 		(effects
 			(font
 				(size 3.175 3.175)
@@ -572,7 +562,7 @@
 	)
 	(text_box "Linear hall effect switches were chosen for the onboard keyboard in order to allow for dynamics while playing via keystroke speed detection which is not supported by digital switches. The MLX90296RLD was chosen in particular because of its ability to be put into an extremely low power mode, which will help extend battery life. "
 		(exclude_from_sim no)
-		(at 119.888 115.062 0)
+		(at 104.648 141.732 0)
 		(size 85.09 44.45)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -590,9 +580,9 @@
 		)
 		(uuid "35378b5f-ba7f-4083-9b12-75d9a6e1ec10")
 	)
-	(hierarchical_label "KEYS_EN"
+	(hierarchical_label "EN"
 		(shape input)
-		(at 210.82 88.9 0)
+		(at 195.58 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -601,9 +591,9 @@
 		)
 		(uuid "07f961ee-182a-437a-b7d6-2158a461edea")
 	)
-	(hierarchical_label "KEYS_EN"
+	(hierarchical_label "EN"
 		(shape input)
-		(at 133.35 87.63 0)
+		(at 118.11 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -612,9 +602,9 @@
 		)
 		(uuid "0af388df-19bc-4bb1-b922-2ccdfb379ea0")
 	)
-	(hierarchical_label "KEYS_EN"
+	(hierarchical_label "EN"
 		(shape input)
-		(at 76.2 64.77 0)
+		(at 60.96 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -623,9 +613,9 @@
 		)
 		(uuid "17a2d3a4-9747-41f5-b6f0-dcc60aab4f94")
 	)
-	(hierarchical_label "KEY12_OUT"
+	(hierarchical_label "KEY12"
 		(shape output)
-		(at 285.75 81.28 0)
+		(at 270.51 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -634,9 +624,9 @@
 		)
 		(uuid "32bbb5d9-2be5-4d95-b08e-e8eca153b8c6")
 	)
-	(hierarchical_label "KEYS_EN"
+	(hierarchical_label "EN"
 		(shape input)
-		(at 267.97 64.77 0)
+		(at 252.73 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -645,9 +635,9 @@
 		)
 		(uuid "51cb2460-5b5b-492f-b5a2-64d2164e69e9")
 	)
-	(hierarchical_label "KEYS_EN"
+	(hierarchical_label "EN"
 		(shape input)
-		(at 191.77 64.77 0)
+		(at 176.53 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -656,9 +646,9 @@
 		)
 		(uuid "572129f2-0ee2-405d-b403-d88e11060143")
 	)
-	(hierarchical_label "KEY6_OUT"
+	(hierarchical_label "KEY6"
 		(shape output)
-		(at 172.72 80.01 0)
+		(at 157.48 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -667,9 +657,9 @@
 		)
 		(uuid "620af02b-e0bf-452c-8271-4dcfcd399fa2")
 	)
-	(hierarchical_label "KEY10_OUT"
+	(hierarchical_label "KEY10"
 		(shape output)
-		(at 248.92 81.28 0)
+		(at 233.68 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -678,9 +668,9 @@
 		)
 		(uuid "62257271-0677-4a86-b282-8f077aeccdf8")
 	)
-	(hierarchical_label "KEY1_OUT"
+	(hierarchical_label "KEY1"
 		(shape output)
-		(at 57.15 80.01 0)
+		(at 41.91 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -689,9 +679,9 @@
 		)
 		(uuid "683c74f6-f3fa-48fe-950a-76146daa7894")
 	)
-	(hierarchical_label "KEYS_EN"
+	(hierarchical_label "EN"
 		(shape input)
-		(at 57.15 87.63 0)
+		(at 41.91 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -700,9 +690,9 @@
 		)
 		(uuid "6c5777c6-c899-4e97-91e2-17d06c9a52f2")
 	)
-	(hierarchical_label "KEYS_EN"
+	(hierarchical_label "EN"
 		(shape input)
-		(at 172.72 87.63 0)
+		(at 157.48 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -711,9 +701,9 @@
 		)
 		(uuid "7c7eeb4b-0313-46b7-ad94-7ab085b7c889")
 	)
-	(hierarchical_label "KEY9_OUT"
+	(hierarchical_label "KEY9"
 		(shape output)
-		(at 229.87 57.15 0)
+		(at 214.63 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -722,9 +712,9 @@
 		)
 		(uuid "8009a701-6f63-416b-914d-50dbc90f4dee")
 	)
-	(hierarchical_label "KEY11_OUT"
+	(hierarchical_label "KEY11"
 		(shape output)
-		(at 267.97 57.15 0)
+		(at 252.73 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -733,9 +723,9 @@
 		)
 		(uuid "846a5209-8cbc-42f1-a078-44ea3b0e420b")
 	)
-	(hierarchical_label "KEYS_EN"
+	(hierarchical_label "EN"
 		(shape input)
-		(at 248.92 88.9 0)
+		(at 233.68 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -744,9 +734,9 @@
 		)
 		(uuid "923200b4-8f19-470e-91a9-e29926c2cd64")
 	)
-	(hierarchical_label "KEYS_EN"
+	(hierarchical_label "EN"
 		(shape input)
-		(at 229.87 64.77 0)
+		(at 214.63 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -755,9 +745,9 @@
 		)
 		(uuid "a78eb9d1-0373-4959-b645-97f7894da082")
 	)
-	(hierarchical_label "KEY8_OUT"
+	(hierarchical_label "KEY8"
 		(shape output)
-		(at 210.82 81.28 0)
+		(at 195.58 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -766,9 +756,9 @@
 		)
 		(uuid "b4a5747f-767a-4de4-bbb5-1122516b89d5")
 	)
-	(hierarchical_label "KEY4_OUT"
+	(hierarchical_label "KEY4"
 		(shape output)
-		(at 114.3 57.15 0)
+		(at 99.06 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -777,9 +767,9 @@
 		)
 		(uuid "b4cd0add-a474-4412-99e3-fcd178e2b876")
 	)
-	(hierarchical_label "KEYS_EN"
+	(hierarchical_label "EN"
 		(shape input)
-		(at 95.25 87.63 0)
+		(at 80.01 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -788,9 +778,9 @@
 		)
 		(uuid "c909a99e-9cdb-4c7c-ba97-6996c836dcfe")
 	)
-	(hierarchical_label "KEY3_OUT"
+	(hierarchical_label "KEY3"
 		(shape output)
-		(at 95.25 80.01 0)
+		(at 80.01 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -799,9 +789,9 @@
 		)
 		(uuid "cdb0e4bd-8c41-4f34-9b14-e98535f77b71")
 	)
-	(hierarchical_label "KEYS_EN"
+	(hierarchical_label "EN"
 		(shape input)
-		(at 114.3 64.77 0)
+		(at 99.06 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -810,9 +800,9 @@
 		)
 		(uuid "dfbe6066-26d8-4111-8789-a845a6fc4a0d")
 	)
-	(hierarchical_label "KEY2_OUT"
+	(hierarchical_label "KEY2"
 		(shape output)
-		(at 76.2 57.15 0)
+		(at 60.96 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -821,9 +811,9 @@
 		)
 		(uuid "ee3bd920-1ce5-4929-8e1a-ca7177050770")
 	)
-	(hierarchical_label "KEY5_OUT"
+	(hierarchical_label "KEY5"
 		(shape output)
-		(at 133.35 80.01 0)
+		(at 118.11 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -832,9 +822,9 @@
 		)
 		(uuid "f40e066a-7c60-4678-988b-81c3dc6bdfb4")
 	)
-	(hierarchical_label "KEY7_OUT"
+	(hierarchical_label "KEY7"
 		(shape output)
-		(at 191.77 57.15 0)
+		(at 176.53 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -843,9 +833,9 @@
 		)
 		(uuid "f8674729-d6b2-4ee7-8cef-15685c53a6e6")
 	)
-	(hierarchical_label "KEYS_EN"
+	(hierarchical_label "EN"
 		(shape input)
-		(at 285.75 88.9 0)
+		(at 270.51 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -856,7 +846,7 @@
 	)
 	(symbol
 		(lib_id "symbols:MLX90296RLD")
-		(at 165.1 83.82 0)
+		(at 149.86 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -866,7 +856,7 @@
 		(dnp no)
 		(uuid "05aa9a7c-8ac0-4f61-b876-37821af23f65")
 		(property "Reference" "U406"
-			(at 154.178 86.868 90)
+			(at 138.938 113.538 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -877,7 +867,7 @@
 			)
 		)
 		(property "Value" "MLX90296RLD"
-			(at 156.718 79.248 90)
+			(at 141.478 105.918 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -888,7 +878,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23W"
-			(at 165.1 100.838 0)
+			(at 149.86 127.508 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -900,7 +890,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.melexis.com/-/media/files/documents/datasheets/mlx90296-datasheet-melexis.pdf"
-			(at 165.1 96.774 0)
+			(at 149.86 123.444 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -911,7 +901,7 @@
 			)
 		)
 		(property "Description" "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, SOT-23W"
-			(at 165.1 98.806 0)
+			(at 149.86 125.476 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -944,7 +934,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 181.61 50.8 0)
+		(at 166.37 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -955,7 +945,7 @@
 		(fields_autoplaced yes)
 		(uuid "08afc521-7c51-478c-b57a-f6b2b4406df5")
 		(property "Reference" "#PWR013"
-			(at 181.61 54.61 0)
+			(at 166.37 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -966,7 +956,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 181.61 45.72 0)
+			(at 166.37 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -976,7 +966,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 181.61 50.8 0)
+			(at 166.37 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -987,7 +977,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 50.8 0)
+			(at 166.37 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -998,7 +988,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 181.61 50.8 0)
+			(at 166.37 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1022,7 +1012,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 238.76 74.93 0)
+		(at 223.52 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1033,7 +1023,7 @@
 		(fields_autoplaced yes)
 		(uuid "094bbfc6-6e7d-4578-a07c-984f082a56db")
 		(property "Reference" "#PWR019"
-			(at 238.76 78.74 0)
+			(at 223.52 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1044,7 +1034,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 238.76 69.85 0)
+			(at 223.52 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1054,7 +1044,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.76 74.93 0)
+			(at 223.52 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1065,7 +1055,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 74.93 0)
+			(at 223.52 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1076,7 +1066,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 238.76 74.93 0)
+			(at 223.52 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1100,7 +1090,7 @@
 	)
 	(symbol
 		(lib_id "symbols:MLX90296RLD")
-		(at 222.25 60.96 0)
+		(at 207.01 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1110,7 +1100,7 @@
 		(dnp no)
 		(uuid "0f90e2a2-3e35-4f12-b64e-e5be997a4f9a")
 		(property "Reference" "U409"
-			(at 211.328 64.008 90)
+			(at 196.088 90.678 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1121,7 +1111,7 @@
 			)
 		)
 		(property "Value" "MLX90296RLD"
-			(at 213.868 56.388 90)
+			(at 198.628 83.058 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1132,7 +1122,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23W"
-			(at 222.25 77.978 0)
+			(at 207.01 104.648 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1144,7 +1134,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.melexis.com/-/media/files/documents/datasheets/mlx90296-datasheet-melexis.pdf"
-			(at 222.25 73.914 0)
+			(at 207.01 100.584 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1155,7 +1145,7 @@
 			)
 		)
 		(property "Description" "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, SOT-23W"
-			(at 222.25 75.946 0)
+			(at 207.01 102.616 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1188,7 +1178,7 @@
 	)
 	(symbol
 		(lib_id "symbols:MLX90296RLD")
-		(at 87.63 83.82 0)
+		(at 72.39 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1198,7 +1188,7 @@
 		(dnp no)
 		(uuid "12d5ea3e-a34b-4802-a5d4-35e3df47edf1")
 		(property "Reference" "U403"
-			(at 76.708 86.868 90)
+			(at 61.468 113.538 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1209,7 +1199,7 @@
 			)
 		)
 		(property "Value" "MLX90296RLD"
-			(at 79.248 79.248 90)
+			(at 64.008 105.918 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1220,7 +1210,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23W"
-			(at 87.63 100.838 0)
+			(at 72.39 127.508 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1232,7 +1222,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.melexis.com/-/media/files/documents/datasheets/mlx90296-datasheet-melexis.pdf"
-			(at 87.63 96.774 0)
+			(at 72.39 123.444 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1243,7 +1233,7 @@
 			)
 		)
 		(property "Description" "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, SOT-23W"
-			(at 87.63 98.806 0)
+			(at 72.39 125.476 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1276,7 +1266,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 181.61 71.12 0)
+		(at 166.37 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1287,7 +1277,7 @@
 		(fields_autoplaced yes)
 		(uuid "286e6559-f7dc-4a63-a885-791244b7441d")
 		(property "Reference" "#PWR014"
-			(at 181.61 77.47 0)
+			(at 166.37 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1298,7 +1288,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 181.61 76.2 0)
+			(at 166.37 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1309,7 +1299,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 181.61 71.12 0)
+			(at 166.37 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1320,7 +1310,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 181.61 71.12 0)
+			(at 166.37 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1331,7 +1321,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 181.61 71.12 0)
+			(at 166.37 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1355,7 +1345,7 @@
 	)
 	(symbol
 		(lib_id "symbols:MLX90296RLD")
-		(at 106.68 60.96 0)
+		(at 91.44 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1365,7 +1355,7 @@
 		(dnp no)
 		(uuid "3ba58f4e-18fa-4135-ad1c-cfc79e10e31a")
 		(property "Reference" "U404"
-			(at 95.758 64.008 90)
+			(at 80.518 90.678 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1376,7 +1366,7 @@
 			)
 		)
 		(property "Value" "MLX90296RLD"
-			(at 98.298 56.388 90)
+			(at 83.058 83.058 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1387,7 +1377,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23W"
-			(at 106.68 77.978 0)
+			(at 91.44 104.648 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1399,7 +1389,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.melexis.com/-/media/files/documents/datasheets/mlx90296-datasheet-melexis.pdf"
-			(at 106.68 73.914 0)
+			(at 91.44 100.584 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1410,7 +1400,7 @@
 			)
 		)
 		(property "Description" "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, SOT-23W"
-			(at 106.68 75.946 0)
+			(at 91.44 102.616 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1443,7 +1433,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 66.04 50.8 0)
+		(at 50.8 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1454,7 +1444,7 @@
 		(fields_autoplaced yes)
 		(uuid "3ffbfc09-45ac-4ce6-963d-d54429f7ba6c")
 		(property "Reference" "#PWR03"
-			(at 66.04 54.61 0)
+			(at 50.8 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1465,7 +1455,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 66.04 45.72 0)
+			(at 50.8 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1475,7 +1465,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 50.8 0)
+			(at 50.8 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1486,7 +1476,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 50.8 0)
+			(at 50.8 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1497,7 +1487,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 66.04 50.8 0)
+			(at 50.8 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1521,7 +1511,7 @@
 	)
 	(symbol
 		(lib_id "symbols:MLX90296RLD")
-		(at 278.13 85.09 0)
+		(at 262.89 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1531,7 +1521,7 @@
 		(dnp no)
 		(uuid "43b23e59-bade-449a-9f12-d89dac6724bb")
 		(property "Reference" "U412"
-			(at 267.208 88.138 90)
+			(at 251.968 114.808 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1542,7 +1532,7 @@
 			)
 		)
 		(property "Value" "MLX90296RLD"
-			(at 269.748 80.518 90)
+			(at 254.508 107.188 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1553,7 +1543,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23W"
-			(at 278.13 102.108 0)
+			(at 262.89 128.778 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1565,7 +1555,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.melexis.com/-/media/files/documents/datasheets/mlx90296-datasheet-melexis.pdf"
-			(at 278.13 98.044 0)
+			(at 262.89 124.714 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1576,7 +1566,7 @@
 			)
 		)
 		(property "Description" "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, SOT-23W"
-			(at 278.13 100.076 0)
+			(at 262.89 126.746 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1609,7 +1599,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 275.59 74.93 0)
+		(at 260.35 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1620,7 +1610,7 @@
 		(fields_autoplaced yes)
 		(uuid "595e13d0-854d-4d20-b17f-8e4176380879")
 		(property "Reference" "#PWR021"
-			(at 275.59 78.74 0)
+			(at 260.35 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1631,7 +1621,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 275.59 69.85 0)
+			(at 260.35 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1641,7 +1631,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 275.59 74.93 0)
+			(at 260.35 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1652,7 +1642,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 275.59 74.93 0)
+			(at 260.35 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1663,7 +1653,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 275.59 74.93 0)
+			(at 260.35 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1687,7 +1677,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 85.09 93.98 0)
+		(at 69.85 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1698,7 +1688,7 @@
 		(fields_autoplaced yes)
 		(uuid "59977b5b-e90f-4d76-9d87-336d05bed0d4")
 		(property "Reference" "#PWR06"
-			(at 85.09 100.33 0)
+			(at 69.85 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1709,7 +1699,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 85.09 99.06 0)
+			(at 69.85 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1720,7 +1710,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 93.98 0)
+			(at 69.85 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1731,7 +1721,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 93.98 0)
+			(at 69.85 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1742,7 +1732,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 85.09 93.98 0)
+			(at 69.85 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1766,7 +1756,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 238.76 95.25 0)
+		(at 223.52 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1777,7 +1767,7 @@
 		(fields_autoplaced yes)
 		(uuid "60112669-2cb0-45e0-90b9-1fdf50ebd719")
 		(property "Reference" "#PWR020"
-			(at 238.76 101.6 0)
+			(at 223.52 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1788,7 +1778,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 238.76 100.33 0)
+			(at 223.52 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1799,7 +1789,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.76 95.25 0)
+			(at 223.52 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1810,7 +1800,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 95.25 0)
+			(at 223.52 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1821,7 +1811,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 238.76 95.25 0)
+			(at 223.52 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1845,7 +1835,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 46.99 93.98 0)
+		(at 31.75 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1856,7 +1846,7 @@
 		(fields_autoplaced yes)
 		(uuid "654048d6-35b2-4b71-ad8d-a1ee8b371918")
 		(property "Reference" "#PWR02"
-			(at 46.99 100.33 0)
+			(at 31.75 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1867,7 +1857,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.99 99.06 0)
+			(at 31.75 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1878,7 +1868,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 46.99 93.98 0)
+			(at 31.75 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1889,7 +1879,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 93.98 0)
+			(at 31.75 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1900,7 +1890,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 46.99 93.98 0)
+			(at 31.75 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1924,7 +1914,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 162.56 93.98 0)
+		(at 147.32 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1935,7 +1925,7 @@
 		(fields_autoplaced yes)
 		(uuid "69df232e-4f94-4959-89ed-5dc956243696")
 		(property "Reference" "#PWR012"
-			(at 162.56 100.33 0)
+			(at 147.32 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1946,7 +1936,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 162.56 99.06 0)
+			(at 147.32 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1957,7 +1947,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 93.98 0)
+			(at 147.32 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1968,7 +1958,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 93.98 0)
+			(at 147.32 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1979,7 +1969,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 162.56 93.98 0)
+			(at 147.32 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2003,7 +1993,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 219.71 71.12 0)
+		(at 204.47 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2014,7 +2004,7 @@
 		(fields_autoplaced yes)
 		(uuid "72196492-bbd4-481e-9f5a-e70bec3c70a7")
 		(property "Reference" "#PWR018"
-			(at 219.71 77.47 0)
+			(at 204.47 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2025,7 +2015,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 219.71 76.2 0)
+			(at 204.47 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2036,7 +2026,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 71.12 0)
+			(at 204.47 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2047,7 +2037,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 71.12 0)
+			(at 204.47 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2058,7 +2048,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 71.12 0)
+			(at 204.47 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2082,7 +2072,7 @@
 	)
 	(symbol
 		(lib_id "symbols:MLX90296RLD")
-		(at 125.73 83.82 0)
+		(at 110.49 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2092,7 +2082,7 @@
 		(dnp no)
 		(uuid "72db1258-f8e6-40c0-8012-dc80006abd6f")
 		(property "Reference" "U405"
-			(at 114.808 86.868 90)
+			(at 99.568 113.538 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2103,7 +2093,7 @@
 			)
 		)
 		(property "Value" "MLX90296RLD"
-			(at 117.348 79.248 90)
+			(at 102.108 105.918 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2114,7 +2104,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23W"
-			(at 125.73 100.838 0)
+			(at 110.49 127.508 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2126,7 +2116,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.melexis.com/-/media/files/documents/datasheets/mlx90296-datasheet-melexis.pdf"
-			(at 125.73 96.774 0)
+			(at 110.49 123.444 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2137,7 +2127,7 @@
 			)
 		)
 		(property "Description" "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, SOT-23W"
-			(at 125.73 98.806 0)
+			(at 110.49 125.476 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2170,7 +2160,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 104.14 71.12 0)
+		(at 88.9 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2181,7 +2171,7 @@
 		(fields_autoplaced yes)
 		(uuid "75b0f99d-aaed-4f32-9d63-d1283d300a5e")
 		(property "Reference" "#PWR010"
-			(at 104.14 77.47 0)
+			(at 88.9 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2192,7 +2182,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 104.14 76.2 0)
+			(at 88.9 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2203,7 +2193,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 71.12 0)
+			(at 88.9 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2214,7 +2204,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 71.12 0)
+			(at 88.9 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2225,7 +2215,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 104.14 71.12 0)
+			(at 88.9 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2249,7 +2239,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 46.99 73.66 0)
+		(at 31.75 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2260,7 +2250,7 @@
 		(fields_autoplaced yes)
 		(uuid "7eee66f0-9c9d-48d7-9281-48f7906fc895")
 		(property "Reference" "#PWR01"
-			(at 46.99 77.47 0)
+			(at 31.75 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2271,7 +2261,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 46.99 68.58 0)
+			(at 31.75 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2281,7 +2271,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 46.99 73.66 0)
+			(at 31.75 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2292,7 +2282,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 73.66 0)
+			(at 31.75 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2303,7 +2293,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 46.99 73.66 0)
+			(at 31.75 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2327,7 +2317,7 @@
 	)
 	(symbol
 		(lib_id "symbols:MLX90296RLD")
-		(at 203.2 85.09 0)
+		(at 187.96 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2337,7 +2327,7 @@
 		(dnp no)
 		(uuid "8d17a4d2-bee8-4e97-b10c-03c6b41d21ac")
 		(property "Reference" "U408"
-			(at 192.278 88.138 90)
+			(at 177.038 114.808 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2348,7 +2338,7 @@
 			)
 		)
 		(property "Value" "MLX90296RLD"
-			(at 194.818 80.518 90)
+			(at 179.578 107.188 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2359,7 +2349,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23W"
-			(at 203.2 102.108 0)
+			(at 187.96 128.778 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2371,7 +2361,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.melexis.com/-/media/files/documents/datasheets/mlx90296-datasheet-melexis.pdf"
-			(at 203.2 98.044 0)
+			(at 187.96 124.714 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2382,7 +2372,7 @@
 			)
 		)
 		(property "Description" "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, SOT-23W"
-			(at 203.2 100.076 0)
+			(at 187.96 126.746 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2415,7 +2405,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 66.04 71.12 0)
+		(at 50.8 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2426,7 +2416,7 @@
 		(fields_autoplaced yes)
 		(uuid "8d4ab9f0-d20d-4e5c-81ec-7582d9de02a3")
 		(property "Reference" "#PWR04"
-			(at 66.04 77.47 0)
+			(at 50.8 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2437,7 +2427,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 66.04 76.2 0)
+			(at 50.8 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2448,7 +2438,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 71.12 0)
+			(at 50.8 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2459,7 +2449,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 71.12 0)
+			(at 50.8 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2470,7 +2460,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 66.04 71.12 0)
+			(at 50.8 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2494,7 +2484,7 @@
 	)
 	(symbol
 		(lib_id "symbols:MLX90296RLD")
-		(at 260.35 60.96 0)
+		(at 245.11 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2504,7 +2494,7 @@
 		(dnp no)
 		(uuid "8d69bd3e-9d81-4003-b18d-099c6e9668e2")
 		(property "Reference" "U411"
-			(at 249.428 64.008 90)
+			(at 234.188 90.678 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2515,7 +2505,7 @@
 			)
 		)
 		(property "Value" "MLX90296RLD"
-			(at 251.968 56.388 90)
+			(at 236.728 83.058 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2526,7 +2516,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23W"
-			(at 260.35 77.978 0)
+			(at 245.11 104.648 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2538,7 +2528,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.melexis.com/-/media/files/documents/datasheets/mlx90296-datasheet-melexis.pdf"
-			(at 260.35 73.914 0)
+			(at 245.11 100.584 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2549,7 +2539,7 @@
 			)
 		)
 		(property "Description" "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, SOT-23W"
-			(at 260.35 75.946 0)
+			(at 245.11 102.616 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2582,7 +2572,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 104.14 50.8 0)
+		(at 88.9 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2593,7 +2583,7 @@
 		(fields_autoplaced yes)
 		(uuid "8f0beabe-fe17-4894-8711-c2f195775e22")
 		(property "Reference" "#PWR09"
-			(at 104.14 54.61 0)
+			(at 88.9 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2604,7 +2594,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 104.14 45.72 0)
+			(at 88.9 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2614,7 +2604,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 50.8 0)
+			(at 88.9 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2625,7 +2615,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 50.8 0)
+			(at 88.9 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2636,7 +2626,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 104.14 50.8 0)
+			(at 88.9 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2660,7 +2650,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 162.56 73.66 0)
+		(at 147.32 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2671,7 +2661,7 @@
 		(fields_autoplaced yes)
 		(uuid "9287b7ce-3190-479f-bfc5-22eaa27f7cca")
 		(property "Reference" "#PWR011"
-			(at 162.56 77.47 0)
+			(at 147.32 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2682,7 +2672,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 162.56 68.58 0)
+			(at 147.32 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2692,7 +2682,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 73.66 0)
+			(at 147.32 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2703,7 +2693,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 73.66 0)
+			(at 147.32 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2714,7 +2704,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 162.56 73.66 0)
+			(at 147.32 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2738,7 +2728,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 275.59 95.25 0)
+		(at 260.35 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2749,7 +2739,7 @@
 		(fields_autoplaced yes)
 		(uuid "93d3cb6f-182e-414f-9f94-85504f554350")
 		(property "Reference" "#PWR022"
-			(at 275.59 101.6 0)
+			(at 260.35 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2760,7 +2750,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 275.59 100.33 0)
+			(at 260.35 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2771,7 +2761,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 275.59 95.25 0)
+			(at 260.35 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2782,7 +2772,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 275.59 95.25 0)
+			(at 260.35 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2793,7 +2783,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 275.59 95.25 0)
+			(at 260.35 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2817,7 +2807,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 123.19 73.66 0)
+		(at 107.95 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2828,7 +2818,7 @@
 		(fields_autoplaced yes)
 		(uuid "958a33e6-10fc-40f6-bee0-4df23db2cdf0")
 		(property "Reference" "#PWR07"
-			(at 123.19 77.47 0)
+			(at 107.95 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2839,7 +2829,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 123.19 68.58 0)
+			(at 107.95 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2849,7 +2839,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 73.66 0)
+			(at 107.95 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2860,7 +2850,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 73.66 0)
+			(at 107.95 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2871,7 +2861,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 123.19 73.66 0)
+			(at 107.95 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2895,7 +2885,7 @@
 	)
 	(symbol
 		(lib_id "symbols:MLX90296RLD")
-		(at 49.53 83.82 0)
+		(at 34.29 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2905,7 +2895,7 @@
 		(dnp no)
 		(uuid "a19a5045-11e6-462d-a84b-c87897e671c4")
 		(property "Reference" "U401"
-			(at 38.608 86.868 90)
+			(at 23.368 113.538 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2916,7 +2906,7 @@
 			)
 		)
 		(property "Value" "MLX90296RLD"
-			(at 41.148 79.248 90)
+			(at 25.908 105.918 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2927,7 +2917,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23W"
-			(at 49.53 100.838 0)
+			(at 34.29 127.508 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2939,7 +2929,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.melexis.com/-/media/files/documents/datasheets/mlx90296-datasheet-melexis.pdf"
-			(at 49.53 96.774 0)
+			(at 34.29 123.444 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2950,7 +2940,7 @@
 			)
 		)
 		(property "Description" "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, SOT-23W"
-			(at 49.53 98.806 0)
+			(at 34.29 125.476 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2983,7 +2973,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 123.19 93.98 0)
+		(at 107.95 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2994,7 +2984,7 @@
 		(fields_autoplaced yes)
 		(uuid "c32ebf0b-e4d7-447b-a24f-9ee2b1ad0e7d")
 		(property "Reference" "#PWR08"
-			(at 123.19 100.33 0)
+			(at 107.95 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3005,7 +2995,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 123.19 99.06 0)
+			(at 107.95 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3016,7 +3006,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 93.98 0)
+			(at 107.95 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3027,7 +3017,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 93.98 0)
+			(at 107.95 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3038,7 +3028,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 123.19 93.98 0)
+			(at 107.95 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3062,7 +3052,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 95.25 0)
+		(at 185.42 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3073,7 +3063,7 @@
 		(fields_autoplaced yes)
 		(uuid "c824cd90-b1ad-49fe-9372-565235124fc6")
 		(property "Reference" "#PWR016"
-			(at 200.66 101.6 0)
+			(at 185.42 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3084,7 +3074,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 100.33 0)
+			(at 185.42 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3095,7 +3085,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 95.25 0)
+			(at 185.42 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3106,7 +3096,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 95.25 0)
+			(at 185.42 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3117,7 +3107,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 200.66 95.25 0)
+			(at 185.42 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3141,7 +3131,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 257.81 71.12 0)
+		(at 242.57 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3152,7 +3142,7 @@
 		(fields_autoplaced yes)
 		(uuid "cbb80818-9fcd-4889-a43a-892f94432282")
 		(property "Reference" "#PWR024"
-			(at 257.81 77.47 0)
+			(at 242.57 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3163,7 +3153,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 257.81 76.2 0)
+			(at 242.57 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3174,7 +3164,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 257.81 71.12 0)
+			(at 242.57 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3185,7 +3175,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 71.12 0)
+			(at 242.57 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3196,7 +3186,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 257.81 71.12 0)
+			(at 242.57 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3220,7 +3210,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 257.81 50.8 0)
+		(at 242.57 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3231,7 +3221,7 @@
 		(fields_autoplaced yes)
 		(uuid "cc7a4080-866b-4562-8aab-14eb4195fd61")
 		(property "Reference" "#PWR023"
-			(at 257.81 54.61 0)
+			(at 242.57 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3242,7 +3232,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 257.81 45.72 0)
+			(at 242.57 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3252,7 +3242,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 257.81 50.8 0)
+			(at 242.57 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3263,7 +3253,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 257.81 50.8 0)
+			(at 242.57 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3274,7 +3264,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 257.81 50.8 0)
+			(at 242.57 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3298,7 +3288,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 200.66 74.93 0)
+		(at 185.42 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3309,7 +3299,7 @@
 		(fields_autoplaced yes)
 		(uuid "d06fbf4e-702e-45b0-99ea-f6049559f94e")
 		(property "Reference" "#PWR015"
-			(at 200.66 78.74 0)
+			(at 185.42 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3320,7 +3310,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 200.66 69.85 0)
+			(at 185.42 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3330,7 +3320,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 74.93 0)
+			(at 185.42 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3341,7 +3331,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 74.93 0)
+			(at 185.42 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3352,7 +3342,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 200.66 74.93 0)
+			(at 185.42 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3376,7 +3366,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 85.09 73.66 0)
+		(at 69.85 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3387,7 +3377,7 @@
 		(fields_autoplaced yes)
 		(uuid "d285ecbe-d5db-4b38-92e3-dbea63bb64c3")
 		(property "Reference" "#PWR05"
-			(at 85.09 77.47 0)
+			(at 69.85 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3398,7 +3388,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 85.09 68.58 0)
+			(at 69.85 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3408,7 +3398,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 73.66 0)
+			(at 69.85 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3419,7 +3409,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 73.66 0)
+			(at 69.85 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3430,7 +3420,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 85.09 73.66 0)
+			(at 69.85 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3454,7 +3444,7 @@
 	)
 	(symbol
 		(lib_id "symbols:MLX90296RLD")
-		(at 241.3 85.09 0)
+		(at 226.06 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3464,7 +3454,7 @@
 		(dnp no)
 		(uuid "e744aac2-656d-468f-97ac-bf69be0cf93c")
 		(property "Reference" "U410"
-			(at 230.378 88.138 90)
+			(at 215.138 114.808 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3475,7 +3465,7 @@
 			)
 		)
 		(property "Value" "MLX90296RLD"
-			(at 232.918 80.518 90)
+			(at 217.678 107.188 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3486,7 +3476,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23W"
-			(at 241.3 102.108 0)
+			(at 226.06 128.778 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3498,7 +3488,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.melexis.com/-/media/files/documents/datasheets/mlx90296-datasheet-melexis.pdf"
-			(at 241.3 98.044 0)
+			(at 226.06 124.714 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3509,7 +3499,7 @@
 			)
 		)
 		(property "Description" "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, SOT-23W"
-			(at 241.3 100.076 0)
+			(at 226.06 126.746 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3542,7 +3532,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3VA")
-		(at 219.71 50.8 0)
+		(at 204.47 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3553,7 +3543,7 @@
 		(fields_autoplaced yes)
 		(uuid "f6ebcf7c-99fd-4189-90be-9b755f4edf1e")
 		(property "Reference" "#PWR017"
-			(at 219.71 54.61 0)
+			(at 204.47 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3564,7 +3554,7 @@
 			)
 		)
 		(property "Value" "+3.3VA"
-			(at 219.71 45.72 0)
+			(at 204.47 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3574,7 +3564,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 50.8 0)
+			(at 204.47 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3585,7 +3575,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 50.8 0)
+			(at 204.47 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3596,7 +3586,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
-			(at 219.71 50.8 0)
+			(at 204.47 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3620,7 +3610,7 @@
 	)
 	(symbol
 		(lib_id "symbols:MLX90296RLD")
-		(at 68.58 60.96 0)
+		(at 53.34 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3630,7 +3620,7 @@
 		(dnp no)
 		(uuid "f7bdcff9-a776-434c-83c3-768df35f422b")
 		(property "Reference" "U402"
-			(at 57.658 64.008 90)
+			(at 42.418 90.678 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3641,7 +3631,7 @@
 			)
 		)
 		(property "Value" "MLX90296RLD"
-			(at 60.198 56.388 90)
+			(at 44.958 83.058 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3652,7 +3642,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23W"
-			(at 68.58 77.978 0)
+			(at 53.34 104.648 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3664,7 +3654,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.melexis.com/-/media/files/documents/datasheets/mlx90296-datasheet-melexis.pdf"
-			(at 68.58 73.914 0)
+			(at 53.34 100.584 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3675,7 +3665,7 @@
 			)
 		)
 		(property "Description" "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, SOT-23W"
-			(at 68.58 75.946 0)
+			(at 53.34 102.616 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3708,7 +3698,7 @@
 	)
 	(symbol
 		(lib_id "symbols:MLX90296RLD")
-		(at 184.15 60.96 0)
+		(at 168.91 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3718,7 +3708,7 @@
 		(dnp no)
 		(uuid "fc98af44-4b55-4174-8bb8-9ccf984ae548")
 		(property "Reference" "U407"
-			(at 173.228 64.008 90)
+			(at 157.988 90.678 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3729,7 +3719,7 @@
 			)
 		)
 		(property "Value" "MLX90296RLD"
-			(at 175.768 56.388 90)
+			(at 160.528 83.058 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3740,7 +3730,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23W"
-			(at 184.15 77.978 0)
+			(at 168.91 104.648 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3752,7 +3742,7 @@
 			)
 		)
 		(property "Datasheet" "https://media.melexis.com/-/media/files/documents/datasheets/mlx90296-datasheet-melexis.pdf"
-			(at 184.15 73.914 0)
+			(at 168.91 100.584 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3763,7 +3753,7 @@
 			)
 		)
 		(property "Description" "Linear Hall Effect Sensor, 2.5 mV/G, 4.5-6.0V supply, SOT-23W"
-			(at 184.15 75.946 0)
+			(at 168.91 102.616 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
