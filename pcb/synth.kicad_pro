@@ -665,7 +665,7 @@
         "uuid": "91045efa-d16b-488f-952a-ff005ff7e6fa"
       }
     ],
-    "used_designators": "#PWR1-32,C1-3,C502,C_Polarized1,J1,R1-4,R502-504,RV1,SW1,SW402-412,SW502,U1-3,U402-412",
+    "used_designators": "#PWR1-32,C1-3,C502,C_Polarized1,J1,R1-4,R502-504,RV1,SW1-4,SW402-412,SW502,U1-3,U402-412",
     "variants": []
   },
   "sheets": [
@@ -676,6 +676,14 @@
     [
       "2cf8aca7-14be-474a-9ac3-7622b0be881c",
       "keyboard"
+    ],
+    [
+      "d1e6e01e-2477-45fa-8573-4613320ae5d7",
+      "joystick"
+    ],
+    [
+      "0c2f8bd4-f008-4968-8bb7-cd8b59c2de57",
+      "buttons"
     ]
   ],
   "text_variables": {},

@@ -26,6 +26,82 @@
 		(uuid "9dd3bf1d-2579-47e0-885f-97ec23cae29d")
 	)
 	(sheet
+		(at 58.42 107.95)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 77 79 104 1)
+		)
+		(uuid "0c2f8bd4-f008-4968-8bb7-cd8b59c2de57")
+		(property "Sheetname" "buttons"
+			(at 58.42 107.188 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "buttons.kicad_sch"
+			(at 71.7046 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "MTN" input
+			(at 64.77 120.65 270)
+			(uuid "f3fdc77b-c3ea-4871-ad28-30eb106c96d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SET" input
+			(at 68.58 120.65 270)
+			(uuid "944abcbc-c850-477a-8d10-052a4d624ee7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SND" input
+			(at 60.96 120.65 270)
+			(uuid "28fb5370-1236-4842-b772-07f477809af5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "synth"
+				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 24.13 130.81)
 		(size 46.99 11.43)
 		(exclude_from_sim no)
@@ -197,6 +273,83 @@
 			(project "synth"
 				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa"
 					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 107.95)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 77 79 104 1)
+		)
+		(uuid "d1e6e01e-2477-45fa-8573-4613320ae5d7")
+		(property "Sheetname" "joystick"
+			(at 24.13 107.2384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "joystick.kicad_sch"
+			(at 24.13 121.2346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SW" output
+			(at 36.83 114.3 0)
+			(uuid "207dc49e-81ce-48ad-ac6a-0f4158b988ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "X" output
+			(at 36.83 110.49 0)
+			(uuid "dc985cc4-1227-41b5-a3a5-d830db9c6c2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Y" output
+			(at 36.83 118.11 0)
+			(uuid "444ea9e9-a662-47ec-86b2-2e46018e58a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "synth"
+				(path "/91045efa-d16b-488f-952a-ff005ff7e6fa"
+					(page "5")
 				)
 			)
 		)
